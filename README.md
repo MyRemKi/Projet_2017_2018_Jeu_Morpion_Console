@@ -1,4 +1,4 @@
-# Projet_2017_2018_Jeu_Morpion_Console
+# Projet_2018_2019_Jeu_Morpion_Console
 
 Jeu de Morpion (Tic-Tac-Toe) en Python, jouable dans le terminal, avec un mode Joueur contre Joueur et un mode Joueur contre IA.
 

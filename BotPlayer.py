@@ -1,7 +1,6 @@
-"""
-Fichier en plus ajouté aui programme pour compléter le projet qui n'était pas terminé à l'année 2017-2018.
-Contient l'IA du bot (BotPlayer) qui joue au Morpion à l'aide d'un petit
-arbre de décision (algorithme minimax)."""
+#Fichier en plus ajouté aui programme pour compléter le projet qui n'était pas terminé à l'année 2017-2018
+#Contient l'IA du bot (BotPlayer) qui joue au Morpion à l'aide d'un petit
+#arbre de décision (algorithme minimax)
 
 
 class BotPlayer:
@@ -17,7 +16,7 @@ class BotPlayer:
         print(f"{self.nom} joue en ligne {ligne + 1}, colonne {colonne + 1}.")
 
     def meilleur_coup(self, plateau):
-        """Teste chaque coup possible et garde celui avec le meilleur score."""
+        #Partie teste de chaque coup possible et garde celui avec le meilleur score
         meilleur_score = None
         meilleure_position = None
         for position in plateau.cases_libres():
@@ -30,9 +29,9 @@ class BotPlayer:
         return meilleure_position
 
     def minimax(self, plateau, profondeur, joueur_max):
-        """Parcourt l'arbre des coups possibles et retourne le score de la
-        position (positif = avantage pour le bot, négatif = avantage pour
-        l'adversaire)."""
+        #Parcourt l'arbre des coups possibles et retourne le score de la
+        #position (positif = avantage pour le bot, négatif = avantage pour
+        #l'adversaire)
         gagnant = plateau.gagnant()
         if gagnant == self.symbole:
             return 10 - profondeur

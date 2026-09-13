@@ -1,4 +1,4 @@
-"""Point d'entrée du jeu du Morpion : menu et boucle de partie."""
+#Point d'entrée du jeu du Morpion : menu et boucle de partie
 
 from morpion import Plateau, Joueur, afficher_regles
 from BotPlayer import BotPlayer

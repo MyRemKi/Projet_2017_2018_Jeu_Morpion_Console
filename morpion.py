@@ -1,4 +1,4 @@
-"""Contient les classes et fonctions de base du jeu du Morpion."""
+#Contient les classes et fonctions de base du jeu du Morpion
 
 
 class Plateau:
